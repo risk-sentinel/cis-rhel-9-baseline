@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "cis_rhel_9_baseline",
+  "project_id": "b6e1f522-fadd-4a55-8d83-b8e7449e87de"
+}
